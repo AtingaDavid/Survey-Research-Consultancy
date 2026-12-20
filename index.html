@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8"/>
-<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<script>document.documentElement.setAttribute("data-theme","dark");</script>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="description" content="David Atinga: Survey Research Consultancy specialising in World Bank Survey Solutions design, implementation, and CAWI/CAPI data collection across Africa."/>
+<meta name="description" content="David Atinga: Survey Research Consultancy specializing in World Bank Survey Solutions design, implementation, and CAWI/CAPI data collection across Africa."/>
 <meta property="og:title" content="Atinga Survey Research | Survey Solutions Consultancy"/>
 <meta property="og:description" content="Professional survey research implementation using World Bank Survey Solutions. CAPI · CAWI · GPS · Data Analysis · GEE Climate Data."/>
 <link rel="canonical" href="https://atingasurvey.netlify.app/"/>
@@ -21,6 +21,7 @@
 <meta name="theme-color" content="#0D2B4E"/>
 <meta property="og:type" content="website"/>
 <title>Atinga Survey Research | Survey Solutions Consultancy</title>
+<meta name="claude:search" content="Preview of a one-page survey research consultancy website. Dark page with a hero and a paradata monitoring card, then short lists of about, services, process and platform advantages with expandable details, and a contact form at the end."/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230D2B4E'/%3E%3Cg fill='%23fff'%3E%3Crect x='7' y='7' width='7' height='7' rx='1.5'/%3E%3Crect x='18' y='7' width='7' height='7' rx='1.5'/%3E%3Crect x='7' y='18' width='7' height='7' rx='1.5'/%3E%3Crect x='18' y='18' width='7' height='7' rx='1.5'/%3E%3C/g%3E%3C/svg%3E"/>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Atinga Survey Research","url":"https://atingasurvey.netlify.app/","description":"Survey design and implementation using World Bank Survey Solutions: CAPI, CAWI and CATI data collection, paradata quality control, GPS and GIS, and data analysis across Africa.","founder":{"@type":"Person","name":"David Atinga","jobTitle":"PhD Applied Economist","url":"https://davidatinga.netlify.app/"},"email":"atingad@gmail.com","areaServed":"Sub-Saharan Africa","knowsAbout":["Survey Solutions","CAPI","CAWI","CATI","Paradata quality control","Development economics"]}
@@ -543,6 +544,39 @@ html .u32{margin-top:10px;font-size:11px;color:#64748b;display:flex;flex-directi
 html .u33{padding:7px 6px;text-align:right;color:#eab308}
 html .u34{padding-bottom:28px}
 html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:6px}
+/* ── COMPACT MIDDLE (summary redesign) ───────────────────────────── */
+.narrow{max-width:860px;margin:0 auto}
+.sub-h{font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:.01em;color:var(--amber-ink);margin:40px 0 12px;padding-left:12px;border-left:3px solid var(--amber);line-height:1.3}
+.sub-h:first-of-type{margin-top:0}
+.lead{font-size:1rem;color:var(--muted);line-height:1.8;margin-bottom:8px}
+.lead strong{color:var(--ink);font-weight:600}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:4px 0 0}
+.fact{font-size:.92rem;color:var(--muted)}
+.fact b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.15rem;color:var(--ink);margin-right:6px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-family:'JetBrains Mono',monospace;font-size:.72rem;padding:4px 11px;border-radius:3px;border:1px solid var(--card-bdr);color:var(--navy);background:var(--card-bg)}
+.entry{padding:14px 0;border-bottom:1px solid var(--rule)}
+.entry:last-child{border-bottom:none}
+.e-row{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.e-title{font-weight:600;color:var(--ink);font-size:.98rem;line-height:1.5}
+.e-tag{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--amber-ink);white-space:nowrap}
+.e-meta{font-size:.88rem;color:var(--muted);margin-top:2px;line-height:1.6}
+.e-meta a{color:var(--teal)}
+.e-num{font-family:'JetBrains Mono',monospace;color:var(--amber-ink);margin-right:8px}
+details>summary{cursor:pointer;list-style:none;font-family:'JetBrains Mono',monospace;font-size:.74rem;padding:6px 0;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);user-select:none;display:inline-block}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:'▸ '}
+details[open]>summary::before{content:'▾ '}
+details>summary:hover{color:var(--navy)}
+.more{font-size:.87rem;color:var(--muted);line-height:1.7;margin-top:6px}
+.more strong{color:var(--ink);font-weight:500}
+details.block{margin-top:22px;padding:14px 18px;border:1px solid var(--card-bdr);border-radius:6px;background:var(--card-bg)}
+details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
+#about,#services,#process,#why{padding-top:72px;padding-bottom:72px}
+#about,#process{background:var(--bg2)}
+#services,#why{background:var(--bg)}
+@media(max-width:600px){.e-row{flex-direction:column;gap:2px}details.block{padding:12px 14px}}
+.pd-caption{position:relative;z-index:1;margin-top:14px;text-align:center;font-size:.88rem;color:rgba(242,246,250,.78);max-width:600px;width:100%}
 </style>
 </head>
 <body>
@@ -562,9 +596,9 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
       <span class="nav-brand-text">Atinga Survey Research</span>
     </a>
     <ul class="nav-links">
+      <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#why">Why Survey Solutions</a></li>
+      <li><a href="#why">Platform</a></li>
       <li><a href="#inquiry" class="nav-cta">Inquire</a></li>
     </ul>
     <button class="theme-toggle" onclick="toggleTheme()" aria-label="Switch between light and dark theme">
@@ -576,9 +610,9 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
   </div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
+  <a href="#about">About</a>
   <a href="#services">Services</a>
-  <a href="#projects">Projects</a>
-  <a href="#why">Why Survey Solutions</a>
+  <a href="#why">Platform</a>
   <a href="#inquiry">Send an Inquiry</a>
 </div>
 
@@ -607,7 +641,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
     <div class="pd-card">
       <div class="pd-head">
         <span class="pd-eyebrow">Survey Solutions · Paradata Monitor</span>
-        <h3 class="pd-title">Northern Ghana Household Welfare Survey</h3>
+        <h3 class="pd-title">Example: Household Survey Quality Dashboard</h3>
         <div class="pd-tags">
           <span class="pd-tag">CAPI</span>
           <span class="pd-tag">CAWI</span>
@@ -619,40 +653,40 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
         <svg class="pd-ring" viewBox="0 0 104 104" role="img" aria-label="1,284 of 1,800 interviews completed, 71.3 percent"><circle cx="52" cy="52" r="44" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="9"/><circle cx="52" cy="52" r="44" fill="none" stroke="#2FC4B2" stroke-width="9" stroke-linecap="round" stroke-dasharray="197.1 276.5" transform="rotate(-90 52 52)"/><text x="52" y="57" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="700" font-size="17" fill="#F2F6FA">71.3%</text></svg>
         <div>
           <span class="pd-prog-label">Fieldwork completed</span>
-          <div class="pd-prog-cap"><strong>1,284 of 1,800 interviews</strong>Pace 38.6 a day against 43 needed. Projected finish about 6 Jun, target 4 Jun.</div>
+          <div class="pd-prog-cap"><strong>1,284 of 1,800 interviews</strong>Pace 38.6 a day against 43 needed. Projected finish: 2 days behind target.</div>
         </div>
       </div>
 
       <div class="pd-grid">
         <div class="pd-tile pd-ok">
-          <span class="pd-k">HQ rejection rate</span>
+          <span class="pd-k">Rejected by HQ</span>
           <span class="pd-v">3.7%</span>
           <span class="pd-s">47 interviews · limit 5%</span>
           <span class="pd-pill pd-ok">Within limit</span>
         </div>
-        <div class="pd-tile pd-review">
+        <div class="pd-tile pd-ok">
           <span class="pd-k">GPS captured</span>
           <span class="pd-v">93.5%</span>
           <span class="pd-s">83 interviews missing</span>
-          <span class="pd-pill pd-review">Review</span>
+          <span class="pd-pill pd-ok">Within limit</span>
         </div>
-        <div class="pd-tile pd-review">
+        <div class="pd-tile pd-ok">
           <span class="pd-k">High-error interviews</span>
           <span class="pd-v">6.9%</span>
           <span class="pd-s">89 interviews over 5 invalid answers</span>
-          <span class="pd-pill pd-review">Review</span>
+          <span class="pd-pill pd-ok">Within limit</span>
         </div>
         <div class="pd-tile pd-review">
-          <span class="pd-k">Flagged night starts</span>
+          <span class="pd-k">Interviews started at night</span>
           <span class="pd-v">14</span>
-          <span class="pd-s">Of 108 starts, 20:00–05:00</span>
+          <span class="pd-s">Of 108 starts, 8 PM–5 AM</span>
           <span class="pd-pill pd-review">Review</span>
         </div>
-        <div class="pd-tile pd-review">
+        <div class="pd-tile pd-ok">
           <span class="pd-k">Average duration</span>
           <span class="pd-v">28.4 <small>min</small></span>
           <span class="pd-s">Median 25.9 min</span>
-          <span class="pd-pill pd-review">Review</span>
+          <span class="pd-pill pd-ok">Within limit</span>
         </div>
         <div class="pd-tile pd-action">
           <span class="pd-k">Interviewers</span>
@@ -667,240 +701,122 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
           <span>View full paradata quality report</span><span class="pd-arrow" aria-hidden="true">→</span>
         </a>
       </div>
-      <div class="pd-foot">Round 1 snapshot, 23 May 2026 · Simulated data</div>
+      <div class="pd-foot">Example snapshot · Simulated data</div>
     </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── WHY REACH OUT STRIP ───────────────────────────────────────── -->
-<section id="why-reach">
-  <div class="reach-grid">
-    <div class="reach-item reveal">
-      <div class="reach-n">10+ years</div>
-      <div class="reach-d">Field research, impact evaluation, and M&amp;E experience across West and East Africa.</div>
-    </div>
-    <div class="reach-item reveal">
-      <div class="reach-n">JICA · USAID · FAO · World Bank</div>
-      <div class="reach-d">Delivered survey research and M&amp;E support to development partners.</div>
-    </div>
-    <div class="reach-item reveal">
-      <div class="reach-n">One clear next step</div>
-      <div class="reach-d">A short consultation to scope your instrument, platform, and field plan.</div>
+    <p class="pd-caption">What clients receive: a quality report updated once a day.</p>
     </div>
   </div>
 </section>
 
-<!-- ── SERVICES ──────────────────────────────────────────────────── -->
+<!-- ── ABOUT (compact) ───────────────────────────────────────────── -->
+<section id="about">
+  <div class="narrow">
+    <div class="s-label">About</div>
+    <h2 class="s-title">Survey research, <em>run by an economist</em></h2>
+    <div class="s-rule"></div>
+    <p class="lead">I am a <strong>PhD applied economist</strong> (University of Tokyo). For more than ten years I have designed and run household and community surveys in Ghana, and I now work with clients across <strong>English-speaking Africa</strong>. Because I am an economist, I design each survey around the analysis it has to support: the sample, the evaluation design and the indicators come first.</p>
+    <div class="facts">
+      <div class="fact"><b>10+ years</b>field research, M&amp;E and impact evaluation</div>
+      <div class="fact"><b>500+ villages</b>surveyed across Ghana</div>
+      <div class="fact"><b>15+ projects</b>with enumerator training</div>
+    </div>
+    <p class="e-meta" style="margin-top:18px"><a href="capability-statement.pdf" target="_blank" rel="noopener">Download capability statement (PDF) →</a></p>
+    <div class="sub-h">Partners and clients</div>
+    <div class="pills">
+      <span class="pill">JICA</span><span class="pill">USAID</span><span class="pill">FAO</span><span class="pill">World Bank</span><span class="pill">IITA / CGIAR</span><span class="pill">IFPRI</span><span class="pill">MoFA Ghana</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES (compact) ────────────────────────────────────────── -->
 <section id="services">
-  <div class="container">
+  <div class="narrow">
     <div class="s-label">What I Do</div>
-    <h2 class="s-title">Professional Survey Research<br/><em>from Design to Delivery</em></h2>
+    <h2 class="s-title">Services</h2>
     <div class="s-rule"></div>
-    <div class="services-grid">
 
-      <div class="svc-card primary reveal">
-        <div class="svc-icon">📋</div>
-        <div class="svc-title">Questionnaire Design &amp; Implementation</div>
-        <div class="svc-desc">End-to-end design of survey instruments in Survey Solutions Designer, including complex rosters, skip logic, validation rules, audio recording, barcode scanning, and multi-language support. Full lifecycle from pilot to final deployment.</div>
-        <span class="svc-tag">Core Service</span>
-      </div>
-
-      <div class="svc-card reveal">
-        <div class="svc-icon">🖥️</div>
-        <div class="svc-title">Survey Deployment</div>
-        <div class="svc-desc">Deploy and configure Survey Solutions headquarters. Includes user management, supervisor and interviewer accounts, synchronisation setup, and API integration.<span class="rm-hidden" id="rm-deploy"> Cloud platforms (Oracle Cloud, AWS, Azure) or on-premises Windows servers supported.</span> <button class="rm-toggle" onclick="toggleRM('rm-deploy',this)" aria-expanded="false">+ more</button></div>
-      </div>
-
-      <div class="svc-card reveal">
-        <div class="svc-icon">📊</div>
-        <div class="svc-title">Field Monitoring &amp; Paradata QC</div>
-        <div class="svc-desc">Real-time monitoring of field progress using paradata. Survey Solutions logs detailed interview metadata natively, timestamps, GPS, audio audits, edits, which R scripts then flag for anomalies in duration, location, and response patterns, rendered as a quality report.<span class="rm-hidden" id="rm-paradata"> Delivered via a static Netlify site, auto-deployed 3× daily (morning, afternoon, evening) through GitHub Actions, and serves the full paradata quality report and a one-page PDF survey update.</span> <button class="rm-toggle" onclick="toggleRM('rm-paradata',this)" aria-expanded="false">+ more</button></div>
-      </div>
-
-      <div class="svc-card reveal">
-        <div class="svc-icon">📈</div>
-        <div class="svc-title">Data Analysis &amp; Report Writing</div>
-        <div class="svc-desc">Statistical analysis of survey data using STATA, R, or Python. Covers descriptive and inferential analysis, impact evaluation (DiD, IV, panel data), and production of research-ready tables, charts, and technical reports.</div>
-      </div>
-
-      <div class="svc-card reveal">
-        <div class="svc-icon">🛰️</div>
-        <div class="svc-title">GEE Climate &amp; Environmental Data</div>
-        <div class="svc-desc">Access and process weather, climate, land-use, and vegetation data from Google Earth Engine to complement household and agricultural surveys. Merge geo-referenced survey data with CHIRPS rainfall, MODIS NDVI, ERA5 climate, and more.</div>
-      </div>
-
-      <div class="svc-card reveal">
-        <div class="svc-icon">🎓</div>
-        <div class="svc-title">Training &amp; Capacity Building</div>
-        <div class="svc-desc">Hands-on training for survey teams, research assistants, and M&amp;E officers on Survey Solutions CAPI/CAWI workflows, quality control protocols, and paradata-based field supervision.</div>
-      </div>
-
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Study and evaluation design</div><div class="e-tag">Economist-led</div></div>
+      <div class="e-meta">Sample design and baseline, midline and endline surveys for impact evaluations.</div>
+      <details><summary>Details</summary><div class="more">Survey and sample design for randomized controlled trials, difference-in-differences and panel studies, with indicators, logframes and results frameworks that meet World Bank, USAID and IFAD requirements. I coordinated RCT fieldwork for a JICA research team in northern Ghana.</div></details>
     </div>
-
-  </div>
-</section>
-
-<!-- ── SELECTED PROJECTS ─────────────────────────────────────────── -->
-<section id="projects">
-  <div class="container">
-    <div class="s-label">Selected Work</div>
-    <h2 class="s-title">A Project <em>from the Field</em></h2>
-    <div class="s-rule"></div>
-    <p class="s-intro">A representative case from over a decade of survey implementation across Sub-Saharan Africa, instrument design, panel structure, and field deployment.</p>
-    <div class="proj-grid">
-
-      <div class="proj-card reveal">
-        <span class="proj-tag">CAPI · Panel</span>
-        <div class="proj-title">JICA Rice Green Revolution Survey</div>
-        <div class="proj-desc">A panel survey covering 108 villages across Northern Ghana, fielded by a team of 30 enumerators and supervisors, examining adoption and impact of rice production technologies under JICA's Green Revolution programme.</div>
-        <!-- Questionnaire links removed (not working). Restore here when a working link is available:
-        <div class="proj-links">
-          <a href="https://webtester.mysurvey.solutions/WebTester/Interview/82f567b72aa145a6b6faf47c7911a1b5/Section/3cf5eb90989e4b11b7c7a2bb28af95df" class="proj-link-tag" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM5 5v14h14v-7h-2v5H7V7h5V5H5z"/></svg>
-            Community Questionnaire
-          </a>
-          <a href="https://webtester.mysurvey.solutions/WebTester/Interview/787841cae6d44fe2bea3ebcef7bc5534/Section/3cf5eb90989e4b11b7c7a2bb28af95df" class="proj-link-tag" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7zM5 5v14h14v-7h-2v5H7V7h5V5H5z"/></svg>
-            Household Questionnaire
-          </a>
-        </div>
-        -->
-      </div>
-
-      <div class="proj-card placeholder reveal">
-        <span class="proj-tag" style="border-color:var(--rule);color:var(--light)">More Work</span>
-        <div class="proj-title">Additional case studies available on request</div>
-        <div class="proj-desc">Several engagements, including World Bank, USAID, and FAO-affiliated survey work, are covered by client confidentiality. Details available during a scoping call.</div>
-        <div class="proj-links">
-          <a href="#inquiry" class="proj-link">Get in touch →</a>
-        </div>
-      </div>
-
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Questionnaire design and implementation</div><div class="e-tag">Core service</div></div>
+      <div class="e-meta">Survey Solutions instruments from pilot to final deployment.</div>
+      <details><summary>Details</summary><div class="more">Complex rosters, skip logic, validation rules, audio recording, barcode scanning and multi-language support, built in Survey Solutions Designer.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Survey deployment</div></div>
+      <div class="e-meta">Headquarters server setup, user accounts and synchronization.</div>
+      <details><summary>Details</summary><div class="more">Supervisor and interviewer accounts, synchronization setup and API integration. Cloud (Oracle Cloud, AWS, Azure) or on-premises Windows servers.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Field monitoring and paradata QC</div></div>
+      <div class="e-meta">Real-time quality checks on duration, location and response patterns.</div>
+      <details><summary>Details</summary><div class="more">Survey Solutions logs timestamps, GPS, audio audits and edits for every interview. R scripts flag anomalies and produce a quality report, published to a static site that updates once a day through GitHub Actions, with a one-page PDF survey update.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Data analysis and report writing</div></div>
+      <div class="e-meta">Stata, R or Python; descriptive analysis to impact evaluation.</div>
+      <details><summary>Details</summary><div class="more">Descriptive and inferential analysis, impact evaluation (DiD, IV, panel data), and research-ready tables, charts and technical reports.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Climate and environmental data (Google Earth Engine)</div></div>
+      <div class="e-meta">Weather, land-use and vegetation data linked to your survey.</div>
+      <details><summary>Details</summary><div class="more">Geo-referenced survey data merged with CHIRPS rainfall, MODIS NDVI, ERA5 climate and other sources.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Training and capacity building</div></div>
+      <div class="e-meta">Hands-on training for enumerators, research assistants and M&amp;E officers.</div>
+      <details><summary>Details</summary><div class="more">Survey Solutions CAPI/CAWI workflows, quality control protocols and paradata-based field supervision.</div></details>
     </div>
   </div>
 </section>
 
-<!-- ── HOW IT WORKS ──────────────────────────────────────────────── -->
+<!-- ── PROCESS (compact) ─────────────────────────────────────────── -->
 <section id="process">
-  <div class="container">
+  <div class="narrow">
     <div class="s-label">How It Works</div>
-    <h2 class="s-title">A Simple Engagement Flow<br/><em>with Low Friction</em></h2>
+    <h2 class="s-title">Engagement in three steps</h2>
     <div class="s-rule"></div>
-    <div class="process-grid">
-
-      <div class="process-step reveal">
-        <div class="process-num">1</div>
-        <div class="process-title">Scoping Call</div>
-        <div class="process-desc">We clarify the study objectives, target population, timeline, and budget, and identify the right collection mode (CAPI, CAWI, or CATI).</div>
-      </div>
-
-      <div class="process-step reveal">
-        <div class="process-num">2</div>
-        <div class="process-title">Instrument &amp; Platform Plan</div>
-        <div class="process-desc">I propose a questionnaire design and Survey Solutions deployment plan, with a clear timeline and deliverables for pilot and rollout.</div>
-      </div>
-
-      <div class="process-step reveal">
-        <div class="process-num">3</div>
-        <div class="process-title">Field Deployment &amp; QC</div>
-        <div class="process-desc">We move into live data collection, with real-time paradata monitoring, quality control, and, where needed, analysis and reporting.</div>
-      </div>
-
-    </div>
+    <div class="entry"><div class="e-title"><span class="e-num">01</span>Scoping call</div><div class="e-meta">Objectives, population, timeline, budget and the right mode (CAPI, CAWI or CATI).</div></div>
+    <div class="entry"><div class="e-title"><span class="e-num">02</span>Instrument and platform plan</div><div class="e-meta">Questionnaire design and deployment plan, with clear deliverables for pilot and rollout.</div></div>
+    <div class="entry"><div class="e-title"><span class="e-num">03</span>Fieldwork and quality control</div><div class="e-meta">Live data collection with paradata monitoring, then analysis and reporting if needed.</div></div>
   </div>
 </section>
 
-<!-- ── WHY SURVEY SOLUTIONS ──────────────────────────────────────── -->
+<!-- ── WHY SURVEY SOLUTIONS (compact) ────────────────────────────── -->
 <section id="why">
-  <div class="container">
-    <div class="s-label">Platform Advantages</div>
+  <div class="narrow">
+    <div class="s-label">Platform</div>
     <h2 class="s-title">Why <em>Survey Solutions</em>?</h2>
     <div class="s-rule"></div>
-    <p class="s-intro">Survey Solutions is a free CAPI/CAWI/CATI platform developed by the World Bank and co-financed by FAO and the Bill &amp; Melinda Gates Foundation. Deployed in 94+ countries by national statistical offices, governments, and research institutions, it is the platform of choice where data quality and total cost-efficiency cannot both be compromised.</p>
-    <div class="why-grid">
+    <p class="lead">A free CAPI/CAWI/CATI platform from the <strong>World Bank</strong>, co-financed by FAO and the Gates Foundation, and used in 94+ countries by statistical offices and research institutions.</p>
 
-      <div class="why-features">
-
-        <div class="why-feat reveal">
-          <div class="why-feat-icon">🌐</div>
-          <div>
-            <div class="why-feat-title">CAWI: Self-Administered Online Interviews</div>
-            <div class="why-feat-desc">Web-mode (CAWI) lets respondents complete questionnaires on any device via a secure URL, suited to Key Informant Interviews, expert surveys, and remote data collection. Auto email reminders keep response rates high without manual follow-up.<span class="rm-hidden" id="rm-cawi"> Respondents can <strong>resume a partially completed interview</strong> at any time, even generating their own resume-link to pick up on a different device, no extra server setup required.</span> <button class="rm-toggle" onclick="toggleRM('rm-cawi',this)" aria-expanded="false">+ more</button></div>
-          </div>
-        </div>
-
-        <div class="why-feat reveal">
-          <div class="why-feat-icon">✅</div>
-          <div>
-            <div class="why-feat-title">Validation and Skip Logic</div>
-            <div class="why-feat-desc">Write validation rules and skip logic using .NET expressions, macros, and lookup tables. Errors are flagged during the interview, which cuts back-office data cleaning.<span class="rm-hidden" id="rm-valid"> Supervisor rejection and commenting workflows enforce multi-level quality control.</span> <button class="rm-toggle" onclick="toggleRM('rm-valid',this)" aria-expanded="false">+ more</button></div>
-          </div>
-        </div>
-
-        <div class="why-feat reveal">
-          <div class="why-feat-icon">🔒</div>
-          <div>
-            <div class="why-feat-title">No Software Cost, World Bank Backing, Any Scale</div>
-            <div class="why-feat-desc">Developed and maintained by the World Bank, free at any scale, with no licensing fee, no subscription tier, and no feature gates. It scales from small KII studies to national census operations, with user role management (HQ admin → Supervisor → Interviewer) and full REST API access for system integration.<span class="rm-hidden" id="rm-secure"> Commercial alternatives like SurveyCTO or CommCare typically start at USD 250–1,000+ per month for equivalent functionality, Survey Solutions carries zero software cost at any scale.</span> <button class="rm-toggle" onclick="toggleRM('rm-secure',this)" aria-expanded="false">+ more</button></div>
-          </div>
-        </div>
-
-        <div class="why-feat reveal">
-          <div class="why-feat-icon">🧾</div>
-          <div>
-            <div class="why-feat-title">Automatic paradata for quality checks</div>
-            <div class="why-feat-desc">Every interview automatically generates a full event log, recording who entered each answer, when, in what order, and how many times it was edited. No setup required.<span class="rm-hidden" id="rm-paradata-why"> Used for interviewer performance scoring, audit-trail documentation, and real-time field quality control. No competing free platform produces structured paradata; it is a paid feature in SurveyCTO and unavailable in KoBoToolbox and ODK.</span> <button class="rm-toggle" onclick="toggleRM('rm-paradata-why',this)" aria-expanded="false">+ more</button></div>
-          </div>
-        </div>
-
-        <div class="why-feat reveal">
-          <div class="why-feat-icon">👥</div>
-          <div>
-            <div class="why-feat-title">Role-Structured Field Management</div>
-            <div class="why-feat-desc">A four-tier user hierarchy, Administrator, Headquarters, Supervisor, Interviewer, each with its own app and defined permissions. Supervisors review and reject interviews with question-level comments.<span class="rm-hidden" id="rm-roles"> HQ monitors the full sample in real time. Assignments are created individually or in batch and pushed to supervisor and interviewer dashboards automatically, at any scale, with full audit trail.</span> <button class="rm-toggle" onclick="toggleRM('rm-roles',this)" aria-expanded="false">+ more</button></div>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="why-panel reveal">
-        <div class="why-panel-label">Collection Modes Supported</div>
-        <h3 class="why-panel-title">One Platform,<br/><em>Every Interview Mode</em></h3>
-        <p class="why-panel-text">Survey Solutions supports mixed-mode data collection, allowing the same questionnaire instrument to be deployed across multiple channels in the same survey round, with CAPI, CAWI, and CATI responses merging automatically into a single export file, ready for analysis.</p>
-        <div class="mode-list">
-          <div class="mode-item">
-            <span class="mode-badge capi">CAPI</span>
-            <div class="mode-text"><strong>Computer-Assisted Personal Interview</strong> Source: Enumerator-led on Android tablets or smartphones, with full offline capability. Audio audit, barcode, image, and sensor capture supported.</div>
-          </div>
-          <div class="mode-item">
-            <span class="mode-badge cawi">CAWI</span>
-            <div class="mode-text"><strong>Computer-Assisted Web Interview</strong> Source: Respondent self-completes via browser. Suited to <strong>KIIs</strong>, expert panels, and remote stakeholders. Auto email reminders and resume-after-start capability built in.</div>
-          </div>
-          <div class="mode-item">
-            <span class="mode-badge cawi" style="background:rgba(90,140,200,.25);color:#7ABCF5;border-color:rgba(90,140,200,.35)">CATI</span>
-            <div class="mode-text"><strong>Computer-Assisted Telephone Interview</strong> Source: Enumerator-administered over phone. The platform records call metadata alongside responses for quality verification.</div>
-          </div>
-          <div class="mode-item">
-            <span class="mode-badge gps">GPS</span>
-            <div class="mode-text"><strong>Geospatial Data Capture</strong> Source: Points, polygons, polylines, and boundaries. Offline satellite imagery for finding sampling points. Geofencing to enforce sampling protocols in the field.</div>
-          </div>
-        </div>
-      </div>
+    <div class="entry">
+      <div class="e-title">No software cost at any scale</div>
+      <details><summary>Details</summary><div class="more">No licence, subscription tier or feature gates, from a small KII study to a national census. Commercial alternatives such as SurveyCTO typically start at USD 250 or more per month.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-title">Automatic paradata for quality checks</div>
+      <details><summary>Details</summary><div class="more">Every interview logs who entered each answer, when, in what order and how many times it changed. No setup needed. Used for interviewer scoring, audit trails and real-time field QC.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-title">Strong validation and skip logic</div>
+      <details><summary>Details</summary><div class="more">.NET expressions, macros and lookup tables catch errors during the interview, which cuts back-office cleaning. Supervisor reject-and-comment workflows add a second layer of control.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-title">Role-based field management</div>
+      <details><summary>Details</summary><div class="more">Administrator, Headquarters, Supervisor and Interviewer each have their own app and permissions. HQ sees the full sample in real time; supervisors return interviews with question-level comments.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-title">Every interview mode on one instrument</div>
+      <div class="e-meta">CAPI (offline tablets) · CAWI (web, suited to KIIs) · CATI (phone) · GPS (points, polygons, geofencing)</div>
+      <details><summary>Details</summary><div class="more">The same questionnaire can run across modes in one survey round, and responses merge into a single export file. CAWI respondents can pause and resume on any device, with automatic email reminders.</div></details>
     </div>
 
-    <!-- ── ENDORSEMENT STRIP ── -->
-    <div style="margin-top:40px;padding:16px 22px;border:1px solid var(--card-bdr);border-radius:6px;background:var(--surface);display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-      <span style="font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--light);flex-shrink:0">Co-financed &amp; Endorsed by</span>
-      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-        <span class="u24">World Bank</span>
-        <span class="u24">FAO · United Nations</span>
-        <span class="u24">Bill &amp; Melinda Gates Foundation</span>
-        <span style="font-family:'JetBrains Mono',monospace;font-size:.72rem;padding:4px 11px;border-radius:3px;border:1px solid var(--teal);color:var(--teal);background:var(--card-bg)">94+ Countries Deployed</span>
-      </div>
-    </div>
-
-    <!-- ── WHY SS DETAILS TAB ── -->
+    <details class="block">
+      <summary>Full evidence brief · 7 sections · 16 sources</summary>
     <style>
     .wss-details-wrap{margin-top:28px}
     .wss-details-toggle{
@@ -1002,16 +918,6 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
       background:linear-gradient(135deg,rgba(91,164,224,.07),rgba(45,192,176,.07));
       border-color:var(--teal2)}
     </style>
-
-    <div class="wss-details-wrap">
-      <button class="wss-details-toggle" onclick="toggleWSSDetails()" aria-expanded="false" id="wssToggleBtn">
-        <span>📋</span>
-        <span>Details: Why Survey Solutions?</span>
-        <span class="wss-details-badge">Full Evidence Brief · 7 Sections · 16 Sources</span>
-        <span class="wss-arrow">▼</span>
-      </button>
-
-      <div class="wss-panel" id="wssPanel">
         <div class="wss-inner">
 
           <!-- PREFACE -->
@@ -1080,7 +986,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
             <li><strong>Zero software cost at any scale:</strong> No licensing fee regardless of the number of surveys, interviewers, or interviews. SurveyCTO starts at USD 250/month for equivalent functionality.</li>
             <li><strong>Pre-loading of identifying data:</strong> Assignment metadata (household rosters, geographic identifiers, prior-wave responses) can be pre-loaded in bulk, which removes manual entry and allows precise sample targeting.</li>
             <li><strong>REST API:</strong> A public REST API allows integration with external databases, custom dashboards and reports, and automated quality control systems.</li>
-            <li><strong>Barcode and sensor capture:</strong> Barcodes, product codes, and device sensor readings (audio, light, movement) can be recorded as data. This supports price surveys, nutrition assessments, and behavioural quality audits.</li>
+            <li><strong>Barcode and sensor capture:</strong> Barcodes, product codes, and device sensor readings (audio, light, movement) can be recorded as data. This supports price surveys, nutrition assessments, and behavioral quality audits.</li>
           </ul>
           <div class="wss-sources">
             <a class="wss-src-link" href="https://mysurvey.solutions/en/" target="_blank" rel="noopener">Survey Solutions Website</a>
@@ -1104,7 +1010,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
             </div>
             <div class="wss-role-body">
               <ul class="wss-list u9">
-                <li><strong>Offline-first tablet app:</strong> Data is stored securely on-device and synchronised when a signal becomes available. Interviewers work in areas with zero connectivity.</li>
+                <li><strong>Offline-first tablet app:</strong> Data is stored securely on-device and synchronized when a signal becomes available. Interviewers work in areas with zero connectivity.</li>
                 <li><strong>Inline real-time validation:</strong> Out-of-range values, inconsistent entries, and failed skip conditions are flagged at the point of data entry, not after the interview.</li>
                 <li><strong>GPS, photo, barcode, and audio capture:</strong> All captured natively within the interview flow. No separate app required.</li>
                 <li><strong>Offline satellite maps and geofencing:</strong> High-resolution satellite imagery and GPS guide interviewers to precise sample points offline. Geofencing enforces location compliance.</li>
@@ -1128,7 +1034,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
             </div>
             <div class="wss-role-body">
               <div class="wss-cite u9">
-                The Supervisor App allows supervisors to: distribute assignments between team members; receive completed interviews from interviewers; review interviews and leave comments, all without an internet connection. The Supervisor app synchronises with the HQ server when internet is available.
+                The Supervisor App allows supervisors to: distribute assignments between team members; receive completed interviews from interviewers; review interviews and leave comments, all without an internet connection. The Supervisor app synchronizes with the HQ server when internet is available.
                 <br/><em>Source: World Bank, Version 18.08 Release Notes</em>
               </div>
               <ul class="wss-list">
@@ -1152,7 +1058,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
             </div>
             <div class="wss-role-body">
               <ul class="wss-list u9">
-                <li><strong>Centralised assignment management:</strong> Create assignments individually or in batch via file upload, assign to supervisors, and monitor progress across the full sample from a single dashboard.</li>
+                <li><strong>Centralized assignment management:</strong> Create assignments individually or in batch via file upload, assign to supervisors, and monitor progress across the full sample from a single dashboard.</li>
                 <li><strong>Real-time interview monitoring:</strong> Live status of all interviews, assigned, started, completed, approved, rejected. Bottlenecks visible immediately.</li>
                 <li><strong>HQ-level approval authority:</strong> HQ can approve interviews already approved by supervisors, or override supervisor decisions and return interviews for correction.</li>
                 <li><strong>Interview diagnostics on export:</strong> Per-interview quality metrics, duration, error count, comment count, unanswered question count, included in every export archive.</li>
@@ -1181,7 +1087,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
                 <li><strong>No vendor lock-in, no subscription risk:</strong> Permanently free. No risk of price increase, feature gate, or discontinuation based on a vendor's funding cycle.</li>
                 <li><strong>Data sovereignty:</strong> All data resides on client-controlled infrastructure. No survey data is held by a third-party SaaS provider.</li>
                 <li><strong>Scale without cost escalation:</strong> 500 or 500,000 households, zero software cost at any scale. Limited only by server capacity, which the project controls.</li>
-                <li><strong>Suitability across all survey types:</strong> Household income and budget surveys, labour force surveys, agricultural surveys, health surveys, enterprise surveys, and more, all supported natively.</li>
+                <li><strong>Suitability across all survey types:</strong> Household income and budget surveys, labor force surveys, agricultural surveys, health surveys, enterprise surveys, and more, all supported natively.</li>
               </ul>
               <div class="wss-sources u9">
                 <a class="wss-src-link" href="https://unstats.un.org/unsd/demographic-social/meetings/2017/dar-es-salaam--regional-workshop-on-2020-census/docs/s16-01-WorldBank.pdf" target="_blank" rel="noopener">UN Statistics Division 2017 (PDF)</a>
@@ -1275,13 +1181,9 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
           </table>
 
         </div><!-- /wss-inner -->
-      </div><!-- /wss-panel -->
-    </div><!-- /wss-details-wrap -->
-
+    </details>
   </div>
 </section>
-
-
 
 <!-- ── INQUIRY ───────────────────────────────────────────────────── -->
 <section id="inquiry">
@@ -1338,7 +1240,7 @@ html .u35{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing
             </div>
           </div>
           <div class="form-group">
-            <label for="forg">Organisation / Institution</label>
+            <label for="forg">Organization / Institution</label>
             <input type="text" id="forg" name="organisation" placeholder="World Bank · IFAD · University…"/>
           </div>
           <div class="form-group">
