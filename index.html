@@ -590,7 +590,27 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
 .v-stats span{font-size:.78rem;color:var(--muted)}
 .v-partners{font-size:.8rem;color:var(--light);line-height:1.6;max-width:560px}.v-partners b{display:block;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:4px}
 .hero-left.v{display:flex;flex-direction:column;justify-content:center;gap:22px}
-.v-proc{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);max-width:560px;border-top:2px solid var(--rule);margin:22px 0 4px;padding:0}.v-proc li{padding:12px 10px 0 0;position:relative}.v-proc .dot{position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--amber)}.v-proc .dot.t{background:var(--teal)}.v-proc b{display:block;font-family:"Bricolage Grotesque",sans-serif;color:var(--ink);font-size:1rem}.v-proc span:not(.dot){font-size:.78rem;color:var(--muted);line-height:1.45;display:block}.hero-left .v-stats{margin-top:26px}@media(max-width:700px){.v-foot{grid-template-columns:1fr!important;gap:22px!important}.v-foot+div{flex-direction:column;gap:6px}}.v-proc{margin:24px 0 22px!important}.v-proc b{font-weight:700!important;margin-bottom:2px}.v-stats span{display:block;line-height:1.4!important}.v-stats b{font-weight:700!important}@media(max-width:600px){.v-proc{grid-template-columns:repeat(2,1fr);row-gap:18px;border-top:0!important}.v-proc li{border-top:2px solid var(--rule)}.v-stats b{font-size:1.15rem}}</style></head>
+.v-proc{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);max-width:560px;border-top:2px solid var(--rule);margin:22px 0 4px;padding:0}.v-proc li{padding:12px 10px 0 0;position:relative}.v-proc .dot{position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--amber)}.v-proc .dot.t{background:var(--teal)}.v-proc b{display:block;font-family:"Bricolage Grotesque",sans-serif;color:var(--ink);font-size:1rem}.v-proc span:not(.dot){font-size:.78rem;color:var(--muted);line-height:1.45;display:block}.hero-left .v-stats{margin-top:26px}@media(max-width:700px){.v-foot{grid-template-columns:1fr!important;gap:22px!important}.v-foot+div{flex-direction:column;gap:6px}}.v-proc{margin:24px 0 22px!important}.v-proc b{font-weight:700!important;margin-bottom:2px}.v-stats span{display:block;line-height:1.4!important}.v-stats b{font-weight:700!important}@media(max-width:600px){.v-proc{grid-template-columns:repeat(2,1fr);row-gap:18px;border-top:0!important}.v-proc li{border-top:2px solid var(--rule)}.v-stats b{font-size:1.15rem}}</style><style>.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;counter-reset:n;margin-top:6px;border-top:1px solid var(--rule)}
+.grid2 .entry{position:relative;padding:18px 0 16px 46px}
+.grid2.num .entry::before{counter-increment:n;content:counter(n,decimal-leading-zero);position:absolute;left:0;top:19px;font-family:"JetBrains Mono",monospace;font-size:.95rem;font-weight:500;color:var(--amber);letter-spacing:.04em}
+.grid2.mark .entry{padding-left:30px}.grid2.mark .entry::before{content:"";position:absolute;left:2px;top:26px;width:9px;height:9px;border-radius:2px;background:var(--teal)}
+.grid2 .e-row{flex-direction:column;gap:6px;align-items:flex-start}
+
+
+@media(max-width:720px){.grid2{grid-template-columns:minmax(0,1fr)}}</style><style>#inquiry .inquiry-wrap{align-items:start}#inquiry .inquiry-form{width:90%;margin-left:auto;margin-right:auto;box-sizing:border-box}
+#inquiry .inquiry-form{padding:22px 26px 18px;display:flex;flex-direction:column}
+#inquiry .inquiry-form form{display:flex;flex-direction:column;flex:1}
+#inquiry .form-group{margin-bottom:12px}
+#inquiry .form-group label{margin-bottom:5px;font-size:.7rem}
+#inquiry .form-group input,#inquiry .form-group select,#inquiry .form-group textarea{padding:8px 12px;font-size:.86rem}
+#inquiry .form-group:has(textarea){flex:1;display:flex;flex-direction:column}
+#inquiry .form-group textarea{min-height:46px;flex:1}#inquiry .inquiry-info>p:last-child{margin-bottom:0}
+#inquiry .form-submit{margin-top:2px}
+#inquiry .form-note{margin-top:7px}
+#inquiry .inquiry-info ol{margin:12px 0 18px!important;gap:14px!important}</style><style>#inquiry ol.steps{gap:22px!important;margin:14px auto 18px!important;padding:0;max-width:380px}
+#inquiry ol.steps>li{position:relative;align-items:center;background:var(--card-bg);border:1px solid var(--card-bdr);border-radius:8px;padding:11px 14px}
+#inquiry ol.steps>li:not(:last-child)::after{content:"";position:absolute;left:50%;margin-left:-6px;bottom:-17px;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-top:8px solid var(--amber)}
+#inquiry ol.steps>li:not(:last-child)::before{content:"";position:absolute;left:50%;margin-left:-1px;bottom:-11px;width:2px;height:10px;background:var(--amber)}</style></head>
 <body>
 
 <!-- ── NAV ──────────────────────────────────────────────────────── -->
@@ -719,7 +739,7 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     </div>
     <p class="pd-caption">What clients receive: a quality report updated once a day.</p>
     </div>
-  </div>
+  
 </section>
 
 <!-- ── ABOUT (compact) ───────────────────────────────────────────── -->
@@ -730,10 +750,6 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     <div class="s-rule"></div>
     <p class="lead">I am an <strong>applied economist</strong>. For more than ten years I have designed and run household and community surveys in Ghana, and I now work with clients across <strong>English-speaking Africa</strong>. Because I am an economist, I design each survey around the analysis it has to support: the sample, the evaluation design and the indicators come first.</p>
     <p class="e-meta" style="margin-top:18px"><a href="capability-statement.pdf" target="_blank" rel="noopener">Download capability statement (PDF) →</a></p>
-    <div class="sub-h">Partners and clients</div>
-    <div class="pills">
-      <span class="pill">JICA</span><span class="pill">USAID</span><span class="pill">FAO</span><span class="pill">World Bank-supported project (COCOBOD)</span><span class="pill">IITA / CGIAR</span><span class="pill">IFPRI</span><span class="pill">MoFA Ghana</span>
-    </div>
   </div>
 </section>
 
@@ -744,20 +760,16 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     <h2 class="s-title">Services</h2>
     <div class="s-rule"></div>
 
+    <div class="grid2 num">
     <div class="entry">
       <div class="e-row"><div class="e-title">Study and evaluation design</div><div class="e-tag">Economist-led</div></div>
       <div class="e-meta">Sample design and baseline, midline and endline surveys for impact evaluations.</div>
       <details><summary>Details</summary><div class="more">Survey and sample design for randomized controlled trials, difference-in-differences and panel studies, with indicators, logframes and results frameworks that meet World Bank, USAID and IFAD requirements. I coordinated RCT fieldwork for a JICA research team in northern Ghana.</div></details>
     </div>
     <div class="entry">
-      <div class="e-row"><div class="e-title">Questionnaire design and implementation</div><div class="e-tag">Core service</div></div>
-      <div class="e-meta">Survey Solutions instruments from pilot to final deployment.</div>
-      <details><summary>Details</summary><div class="more">Complex rosters, skip logic, validation rules, audio recording, barcode scanning and multi-language support, built in Survey Solutions Designer.</div></details>
-    </div>
-    <div class="entry">
-      <div class="e-row"><div class="e-title">Survey deployment</div></div>
-      <div class="e-meta">Headquarters setup, user accounts and synchronization.</div>
-      <details><summary>Details</summary><div class="more">Supervisor and interviewer accounts, synchronization setup and API integration. Cloud (Oracle Cloud or AWS) or on-premises Windows servers.</div></details>
+      <div class="e-row"><div class="e-title">Questionnaire design and survey deployment</div><div class="e-tag">Core service</div></div>
+      <div class="e-meta">Survey Solutions instruments from pilot to launch, with Headquarters setup, user accounts and synchronization.</div>
+      <details><summary>Details</summary><div class="more">Complex rosters, skip logic, validation rules, audio recording, barcode scanning and multi-language support, built in Survey Solutions Designer. Supervisor and interviewer accounts, synchronization setup and API integration, on cloud servers (Oracle Cloud or AWS) or on-premises Windows servers.</div></details>
     </div>
     <div class="entry">
       <div class="e-row"><div class="e-title">Field monitoring and paradata QC</div></div>
@@ -778,6 +790,7 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
       <div class="e-row"><div class="e-title">Training and capacity building</div></div>
       <div class="e-meta">Hands-on training for enumerators, research assistants and M&amp;E officers.</div>
       <details><summary>Details</summary><div class="more">Survey Solutions CAPI/CAWI workflows, quality control protocols and paradata-based field supervision.</div></details>
+    </div>
     </div>
   </div>
 </section>
@@ -802,9 +815,14 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     <div class="s-rule"></div>
     <p class="lead">A free CAPI/CAWI/CATI platform from the <strong>World Bank</strong>, co-financed by FAO and the Gates Foundation, and used in 94+ countries by statistical offices and research institutions.</p>
 
+    <div class="grid2 mark">
     <div class="entry">
       <div class="e-title">No software cost at any scale</div>
-      <details><summary>Details</summary><div class="more">No licence, subscription tier or feature gates, from a small KII study to a national census. Commercial alternatives such as SurveyCTO charge a paid subscription.</div></details>
+      <details><summary>Details</summary><div class="more">No license fee, subscription tier or feature gates, from a small KII study to a national census. Commercial alternatives such as SurveyCTO charge a subscription.</div></details>
+    </div>
+    <div class="entry">
+      <div class="e-title">Your data stays on your server</div>
+      <details><summary>Details</summary><div class="more">The server can run on your institution’s own infrastructure or on a cloud server you control, so you keep full ownership of the data. Assignments can be preloaded with sample details, and a REST API connects the data to your own analysis pipeline.</div></details>
     </div>
     <div class="entry">
       <div class="e-title">Automatic paradata for quality checks</div>
@@ -820,8 +838,8 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     </div>
     <div class="entry">
       <div class="e-title">Every interview mode on one instrument</div>
-      <div class="e-meta">CAPI (offline tablets) · CAWI (web, suited to KIIs) · CATI (phone) · GPS (points, polygons, geofencing)</div>
-      <details><summary>Details</summary><div class="more">The same questionnaire can run across modes in one survey round, and responses merge into a single export file. CAWI respondents can pause and resume on any device, with automatic email reminders.</div></details>
+      <details><summary>Details</summary><div class="more">CAPI (offline tablets), CAWI (web, suited to KIIs), CATI (phone) and GPS (points, polygons, geofencing). The same questionnaire can run across modes in one survey round, and responses merge into a single export file. CAWI respondents can pause and resume on any device, with automatic email reminders.</div></details>
+    </div>
     </div>
 
     <details class="block">
@@ -1117,7 +1135,7 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
           </div>
           <ul class="wss-list">
             <li><strong>Interviewer performance monitoring:</strong> Duration per question, total interview duration, and back-editing patterns flag enumerators who may be rushing, fabricating, or deviating from protocol.</li>
-            <li><strong>Composite quality risk scoring:</strong> Paradata can be processed in R, Stata, or Python to produce risk scores per interviewer, use it for targeted back-checks and retraining.</li>
+            <li><strong>Composite quality risk scoring:</strong> Paradata can be processed in R, Stata, or Python to produce a risk score for each interviewer, which then guides targeted back-checks and retraining.</li>
             <li><strong>Audit-ready documentation:</strong> A formal, exportable audit log satisfying donor data quality assurance requirements without additional tooling.</li>
             <li><strong>No competing free platform provides this:</strong> KoBoToolbox and ODK produce no structured paradata. SurveyCTO offers audio audit as a paid feature. Survey Solutions includes full event-level paradata as a standard, automatic output, at zero software cost.</li>
           </ul>
@@ -1196,16 +1214,16 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
 
 <!-- ── INQUIRY ───────────────────────────────────────────────────── -->
 <section id="inquiry"><div class="container"><div class="s-label">Get in touch</div><h2 class="s-title">Start your <em>survey project</em></h2><div class="s-rule"></div><div class="inquiry-wrap"><div class="inquiry-info"><h3>What happens next</h3>
-<ol style="list-style:none;display:flex;flex-direction:column;gap:18px;margin:14px 0 22px"><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">1</span><div><b style="color:var(--ink);font-weight:600">Send a short note</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Study aims, country, sample and timeline, as far as you know them.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">2</span><div><b style="color:var(--ink);font-weight:600">Scoping call</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">A call to agree on design, instruments and quality checks.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">3</span><div><b style="color:var(--ink);font-weight:600">Written proposal</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Scope, workplan, timeline and budget for your review.</div></div></li></ol>
-<p style="font-size:.9rem;color:var(--muted)">Or email <a class="v-link" href="mailto:atingad@gmail.com">atingad@gmail.com</a> · <a class="v-link" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a></p></div><div class="inquiry-form"><form id="inquiryForm" action="https://formspree.io/f/mbdwkyry" method="POST"><input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+<ol class="steps" style="list-style:none;display:flex;flex-direction:column;gap:18px;margin:14px 0 22px"><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">1</span><div><b style="color:var(--ink);font-weight:600">Send a short note</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Study aims, country, sample and timeline, as far as you know them.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">2</span><div><b style="color:var(--ink);font-weight:600">Scoping call</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">A call to agree on design, instruments and quality checks.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">3</span><div><b style="color:var(--ink);font-weight:600">Written proposal</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Scope, workplan, timeline and budget for your review.</div></div></li></ol>
+<p style="font-size:.9rem;color:var(--muted)">Or email <a class="v-link" href="mailto:atingad@gmail.com">atingad@gmail.com</a> · <a class="v-link" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a><br>I reply within 1–2 business days.</p></div><div class="inquiry-form"><form id="inquiryForm" action="https://formspree.io/f/mbdwkyry" method="POST"><input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
 <div class="form-row"><div class="form-group"><label for="fname">Your name</label><input id="fname" type="text" name="name" placeholder="Jane Smith" required/></div><div class="form-group"><label for="femail">Email</label><input id="femail" type="email" name="email" placeholder="jane@institution.org" required/></div></div>
-<div class="form-row"><div class="form-group"><label for="forg">Organization</label><input id="forg" type="text" name="organisation" placeholder="Organization or university"/></div><div class="form-group"><label for="ftype">Service</label><select id="ftype" name="service_type"><option value="">Select a service…</option><option>Study and evaluation design</option><option>Questionnaire design and implementation</option><option>Survey deployment (server setup)</option><option>Field monitoring and paradata QC</option><option>Data analysis and report writing</option><option>Climate and environmental data (GEE)</option><option>Training and capacity building</option><option>Full survey package</option><option>Other</option></select></div></div>
+<div class="form-row"><div class="form-group"><label for="forg">Organization</label><input id="forg" type="text" name="organisation" placeholder="Organization or university"/></div><div class="form-group"><label for="ftype">Service</label><select id="ftype" name="service_type"><option value="">Select a service…</option><option>Study and evaluation design</option><option>Questionnaire design and survey deployment</option><option>Field monitoring and paradata QC</option><option>Data analysis and report writing</option><option>Climate and environmental data (GEE)</option><option>Training and capacity building</option><option>Full survey package</option><option>Other</option></select></div></div>
 
 <div class="form-group"><label for="fmsg">About your study</label><textarea id="fmsg" name="message" placeholder="Country, target population, sample size, timeline and budget range, if known" required></textarea></div>
-<div class="form-submit"><button type="submit" class="btn-p" style="width:100%;justify-content:center">Send inquiry →</button></div><p class="form-note">I reply within 1–2 business days.</p><div id="form-status"></div></form></div></div></div></section><footer><div class="v-foot" style="max-width:1160px;margin:0 auto;padding:40px 32px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px">
+<div class="form-submit"><button type="submit" class="btn-p" style="width:100%;justify-content:center">Send inquiry →</button></div><div id="form-status"></div></form></div></div></div></section><footer><div class="v-foot" style="max-width:1160px;margin:0 auto;padding:40px 32px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px">
 <div><div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;color:#fff;font-size:1.05rem">Atinga Survey Research</div><div style="font-size:.84rem;color:rgba(255,255,255,.55);line-height:1.6;margin-top:6px;max-width:320px">Survey design, data collection and quality control for development research.</div></div>
-<div><div class="u35">Explore</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="#services">Services</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="paradata-report.html">Example quality report</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="capability-statement.pdf">Capability statement (PDF)</a></div></div>
-<div><div class="u35">Contact</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px;color:rgba(255,255,255,.72)"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="mailto:atingad@gmail.com">atingad@gmail.com</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://davidatinga.netlify.app/">Academic portfolio</a></div></div></div>
+<div><div class="u35" style="font-weight:700;color:rgba(255,255,255,.85)">Explore</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="#services">Services</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="paradata-report.html">Example quality report</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="capability-statement.pdf">Capability statement (PDF)</a></div></div>
+<div><div class="u35" style="font-weight:700;color:rgba(255,255,255,.85)">Contact</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px;color:rgba(255,255,255,.72)"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="mailto:atingad@gmail.com">atingad@gmail.com</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://davidatinga.netlify.app/">Academic portfolio</a></div></div></div>
 <div style="max-width:1160px;margin:0 auto;padding:16px 32px 26px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;font-size:.74rem;color:rgba(255,255,255,.4);font-family:'JetBrains Mono',monospace"><span>© 2026 David Atinga · Atinga Survey Research</span><span>Minnesota, USA · Central Time</span></div></footer>
 
 <script>
@@ -1289,5 +1307,5 @@ function toggleWSSRole(id){
   document.getElementById(id).classList.toggle('open');
 }
 </script>
-</body>
+<script>(function(){var st=document.querySelector("#inquiry ol.steps"),f=document.querySelector("#inquiry .inquiry-form"),info=document.querySelector("#inquiry .inquiry-info");if(!st||!f||!info)return;function run(){f.style.height="";f.style.marginTop="";if(innerWidth<=900)return;var s=st.getBoundingClientRect(),i=info.getBoundingClientRect();f.style.marginTop=(s.top-i.top)+"px";var need=s.height;f.style.height=need+"px";if(f.scrollHeight>need+1)f.style.height="";}addEventListener("resize",run);addEventListener("load",run);run();})();</script></body>
 </html>
