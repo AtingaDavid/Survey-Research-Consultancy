@@ -577,7 +577,20 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
 @media(max-width:600px){.e-row{flex-direction:column;gap:2px}details.block{padding:12px 14px}}
 .pd-caption{position:relative;z-index:1;margin-top:14px;text-align:center;font-size:.88rem;color:rgba(242,246,250,.78);max-width:600px;width:100%}
 </style>
-</head>
+<style>.v-eb{font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+.v-h{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;color:var(--ink);letter-spacing:-.02em;line-height:1.06}
+.v-h em{font-style:normal;color:var(--teal)}
+.v-p{color:var(--muted);font-size:1.02rem;line-height:1.7;max-width:540px}
+.v-p strong{color:var(--ink);font-weight:500}
+.v-acts{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.v-link{color:var(--teal);text-decoration:none;font-size:.92rem;font-weight:500}
+.v-stats{display:flex;gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);max-width:560px}
+.v-stats div{flex:1;padding:14px 16px 14px 0}.v-stats div+div{padding-left:16px;border-left:1px solid var(--rule)}
+.v-stats b{display:block;white-space:nowrap;font-family:'Bricolage Grotesque',sans-serif;font-size:1.3rem;color:var(--ink);font-weight:700;line-height:1.1}
+.v-stats span{font-size:.78rem;color:var(--muted)}
+.v-partners{font-size:.8rem;color:var(--light);line-height:1.6;max-width:560px}.v-partners b{display:block;font-family:'JetBrains Mono',monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:4px}
+.hero-left.v{display:flex;flex-direction:column;justify-content:center;gap:22px}
+.v-proc{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);max-width:560px;border-top:2px solid var(--rule);margin:22px 0 4px;padding:0}.v-proc li{padding:12px 10px 0 0;position:relative}.v-proc .dot{position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--amber)}.v-proc .dot.t{background:var(--teal)}.v-proc b{display:block;font-family:"Bricolage Grotesque",sans-serif;color:var(--ink);font-size:1rem}.v-proc span:not(.dot){font-size:.78rem;color:var(--muted);line-height:1.45;display:block}.hero-left .v-stats{margin-top:26px}@media(max-width:700px){.v-foot{grid-template-columns:1fr!important;gap:22px!important}.v-foot+div{flex-direction:column;gap:6px}}.v-proc{margin:24px 0 22px!important}.v-proc b{font-weight:700!important;margin-bottom:2px}.v-stats span{display:block;line-height:1.4!important}.v-stats b{font-weight:700!important}@media(max-width:600px){.v-proc{grid-template-columns:repeat(2,1fr);row-gap:18px;border-top:0!important}.v-proc li{border-top:2px solid var(--rule)}.v-stats b{font-size:1.15rem}}</style></head>
 <body>
 
 <!-- ── NAV ──────────────────────────────────────────────────────── -->
@@ -622,6 +635,7 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
     <h1 class="hero-headline">Design &amp; Implement <em>Survey Research</em> that Works in the Field</h1>
     <div class="hero-rule"></div>
     <p class="hero-sub">End-to-end survey implementation using the <strong>World Bank Survey Solutions</strong> platform, from questionnaire design and server deployment to data collection, quality monitoring, and analysis.</p>
+<ol class="v-proc"><li><span class="dot"></span><b>1. Design</b><span>Sample, questionnaire, validation</span></li><li><span class="dot"></span><b>2. Deploy</b><span>Survey deployment, accounts setup, training</span></li><li><span class="dot t"></span><b>3. Monitor</b><span>Daily paradata checks</span></li><li><span class="dot"></span><b>4. Analyze</b><span>Cleaning, analysis, report</span></li></ol>
     <div class="hero-tags">
       <span class="htag">CAPI · CAWI · CATI</span>
       <span class="htag">GPS &amp; GIS</span>
@@ -634,6 +648,7 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
       <a href="#services" class="btn-o">View Services</a>
       <a href="https://davidatinga.netlify.app/" target="_blank" rel="noopener" class="btn-t">Portfolio →</a>
     </div>
+<div class="v-stats"><div><b>10+</b><span>years of field research</span></div><div><b>500+</b><span>villages surveyed</span></div><div><b>15+</b><span>projects with enumerator training</span></div></div>
   </div>
 
   <div class="hero-right">
@@ -1185,121 +1200,18 @@ details.block>.wss-inner{padding:18px 4px 4px;max-height:none}
 </section>
 
 <!-- ── INQUIRY ───────────────────────────────────────────────────── -->
-<section id="inquiry">
-  <div class="container">
-    <div class="s-label">Get in Touch</div>
-    <h2 class="s-title">Start Your <em>Survey Project</em></h2>
-    <div class="s-rule"></div>
+<section id="inquiry"><div class="container"><div class="s-label">Get in touch</div><h2 class="s-title">Start your <em>survey project</em></h2><div class="s-rule"></div><div class="inquiry-wrap"><div class="inquiry-info"><h3>What happens next</h3>
+<ol style="list-style:none;display:flex;flex-direction:column;gap:18px;margin:14px 0 22px"><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">1</span><div><b style="color:var(--ink);font-weight:600">Send a short note</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Study aims, country, sample and timeline, as far as you know them.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">2</span><div><b style="color:var(--ink);font-weight:600">Scoping call</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">A call to agree on design, instruments and quality checks.</div></div></li><li style="display:flex;gap:14px"><span style="flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amber);color:var(--amber);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem">3</span><div><b style="color:var(--ink);font-weight:600">Written proposal</b><div style="color:var(--muted);font-size:.9rem;line-height:1.55">Scope, workplan, timeline and budget for your review.</div></div></li></ol>
+<p style="font-size:.9rem;color:var(--muted)">Or email <a class="v-link" href="mailto:atingad@gmail.com">atingad@gmail.com</a> · <a class="v-link" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a></p></div><div class="inquiry-form"><form id="inquiryForm" action="https://formspree.io/f/mbdwkyry" method="POST"><input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+<div class="form-row"><div class="form-group"><label for="fname">Your name</label><input id="fname" type="text" name="name" placeholder="Jane Smith" required/></div><div class="form-group"><label for="femail">Email</label><input id="femail" type="email" name="email" placeholder="jane@institution.org" required/></div></div>
+<div class="form-row"><div class="form-group"><label for="forg">Organization</label><input id="forg" type="text" name="organisation" placeholder="Organization or university"/></div><div class="form-group"><label for="ftype">Service</label><select id="ftype" name="service_type"><option value="">Select a service…</option><option>Study and evaluation design</option><option>Questionnaire design and implementation</option><option>Survey deployment (server setup)</option><option>Field monitoring and paradata QC</option><option>Data analysis and report writing</option><option>Climate and environmental data (GEE)</option><option>Training and capacity building</option><option>Full survey package</option><option>Other</option></select></div></div>
 
-    <div class="inquiry-wrap">
-      <div class="inquiry-info">
-        <h3>Let's scope your study together</h3>
-        <p>Whether you're planning a baseline household survey, deploying a KII instrument to remote stakeholders, or need to link field data with satellite climate records, I'd welcome a conversation about how I can help.</p>
-        <p>Based in Minnesota, USA. Available for remote and international engagements across Africa and beyond.</p>
-
-        <a class="inquiry-contact-item" href="mailto:atingad@gmail.com">
-          <div class="ici-icon">✉</div>
-          <div>
-            <div class="ici-label">Email</div>
-            <div class="ici-val">atingad@gmail.com</div>
-          </div>
-        </a>
-        <a class="inquiry-contact-item" href="https://www.linkedin.com/in/atingadavid" target="_blank" rel="noopener">
-          <div class="ici-icon">in</div>
-          <div>
-            <div class="ici-label">LinkedIn</div>
-            <div class="ici-val">linkedin.com/in/atingadavid</div>
-          </div>
-        </a>
-        <div class="inquiry-contact-item" style="cursor:default">
-          <div class="ici-icon">📍</div>
-          <div>
-            <div class="ici-label">Location</div>
-            <div class="ici-val">Minnesota, USA · Remote &amp; International</div>
-          </div>
-        </div>
-
-        <a href="https://davidatinga.netlify.app/" class="portfolio-link" target="_blank" rel="noopener">
-          View full academic portfolio →
-        </a>
-      </div>
-
-      <div class="inquiry-form reveal">
-        <div class="form-title">Send an Inquiry</div>
-        <form id="inquiryForm" action="https://formspree.io/f/mbdwkyry" method="POST">
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
-          <div class="form-row">
-            <div class="form-group">
-              <label for="fname">Your Name</label>
-              <input type="text" id="fname" name="name" placeholder="Dr. Jane Smith" required/>
-            </div>
-            <div class="form-group">
-              <label for="femail">Email Address</label>
-              <input type="email" id="femail" name="email" placeholder="jane@institution.org" required/>
-            </div>
-          </div>
-          <div class="form-group">
-            <label for="forg">Organization / Institution</label>
-            <input type="text" id="forg" name="organisation" placeholder="World Bank · IFAD · University…"/>
-          </div>
-          <div class="form-group">
-            <label for="ftype">Service Required</label>
-            <select id="ftype" name="service_type">
-              <option value="">Select a service…</option>
-              <option>Questionnaire Design &amp; Survey Solutions Setup</option>
-              <option>CAWI / KII Instrument Design</option>
-              <option>Server Deployment &amp; Configuration</option>
-              <option>Field Monitoring &amp; Paradata QC</option>
-              <option>Data Analysis &amp; Report Writing</option>
-              <option>GEE Climate &amp; Environmental Data</option>
-              <option>Training / Capacity Building</option>
-              <option>Full Survey Implementation Package</option>
-              <option>Other / General Inquiry</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="fmsg">Project Description</label>
-            <textarea id="fmsg" name="message" placeholder="Briefly describe your study, target population, timeline, and any specific requirements…" required></textarea>
-          </div>
-          <div class="form-submit">
-            <button type="submit" class="btn-p" style="width:100%;justify-content:center">Send Inquiry →</button>
-          </div>
-          <p class="form-note">I typically respond within 1–2 business days.</p>
-          <div id="form-status"></div>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── PARADATA QUALITY DRAWER ────────────────────────────────────── -->
-
-
-<!-- ── FOOTER ─────────────────────────────────────────────────────── -->
-<footer>
-  <div style="max-width:1160px;margin:0 auto;padding:36px 32px 0;display:flex;gap:40px;flex-wrap:wrap;border-bottom:1px solid rgba(255,255,255,.08)">
-    <div class="u34">
-      <div class="u35">Email</div>
-      <a href="mailto:atingad@gmail.com" style="font-size:.85rem;color:rgba(255,255,255,.75);text-decoration:none">atingad@gmail.com</a>
-    </div>
-    <div class="u34">
-      <div class="u35">Response Time</div>
-      <div style="font-size:.85rem;color:rgba(255,255,255,.75)">1–2 business days</div>
-    </div>
-    <div class="u34">
-      <div class="u35">Timezone</div>
-      <div style="font-size:.85rem;color:rgba(255,255,255,.75)">Central Time (CT)</div>
-    </div>
-  </div>
-  <div class="footer-bottom" style="max-width:1160px;margin:0 auto;padding:28px 32px;border-top:none;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
-    <div class="footer-copy">© 2026 David Atinga · Atinga Survey Research</div>
-    <div style="display:flex;gap:20px;align-items:center">
-      <a href="#inquiry" style="font-size:.73rem;color:rgba(255,255,255,.38);text-decoration:none;font-family:'JetBrains Mono',monospace;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,.7)'" onmouseout="this.style.color='rgba(255,255,255,.38)'">Inquire</a>
-      <a href="https://davidatinga.netlify.app/" target="_blank" rel="noopener" style="font-size:.73rem;color:rgba(255,255,255,.38);text-decoration:none;font-family:'JetBrains Mono',monospace;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,.7)'" onmouseout="this.style.color='rgba(255,255,255,.38)'">Portfolio →</a>
-      <a href="https://mysurvey.solutions" target="_blank" rel="noopener" style="font-size:.73rem;color:rgba(255,255,255,.38);text-decoration:none;font-family:'JetBrains Mono',monospace;transition:color .2s" onmouseover="this.style.color='rgba(255,255,255,.7)'" onmouseout="this.style.color='rgba(255,255,255,.38)'">Survey Solutions ↗</a>
-    </div>
-  </div>
-</footer>
+<div class="form-group"><label for="fmsg">About your study</label><textarea id="fmsg" name="message" placeholder="Country, target population, sample size, timeline and budget range, if known" required></textarea></div>
+<div class="form-submit"><button type="submit" class="btn-p" style="width:100%;justify-content:center">Send inquiry →</button></div><p class="form-note">I reply within 1–2 business days.</p><div id="form-status"></div></form></div></div></div></section><footer><div class="v-foot" style="max-width:1160px;margin:0 auto;padding:40px 32px 26px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px">
+<div><div style="font-family:'Bricolage Grotesque',sans-serif;font-weight:700;color:#fff;font-size:1.05rem">Atinga Survey Research</div><div style="font-size:.84rem;color:rgba(255,255,255,.55);line-height:1.6;margin-top:6px;max-width:320px">Survey design, data collection and quality control for development research.</div></div>
+<div><div class="u35">Explore</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="#services">Services</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="paradata-report.html">Example quality report</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="capability-statement.pdf">Capability statement (PDF)</a></div></div>
+<div><div class="u35">Contact</div><div style="display:flex;flex-direction:column;gap:6px;font-size:.85rem;margin-top:8px;color:rgba(255,255,255,.72)"><a style="color:rgba(255,255,255,.72);text-decoration:none" href="mailto:atingad@gmail.com">atingad@gmail.com</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://www.linkedin.com/in/atingadavid">LinkedIn</a><a style="color:rgba(255,255,255,.72);text-decoration:none" href="https://davidatinga.netlify.app/">Academic portfolio</a></div></div></div>
+<div style="max-width:1160px;margin:0 auto;padding:16px 32px 26px;border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;font-size:.74rem;color:rgba(255,255,255,.4);font-family:'JetBrains Mono',monospace"><span>© 2026 David Atinga · Atinga Survey Research</span><span>Minnesota, USA · Central Time</span></div></footer>
 
 <script>
 /* Read more toggle */
